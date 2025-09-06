@@ -1,0 +1,57 @@
+2025-08-22T00:03:57+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T00:17:30+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T00:17:30+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T00:17:30+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T00:37:54+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T01:31:57+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T01:49:12+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T01:49:12+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T01:53:07+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T01:53:07+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T02:43:49+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T02:47:07+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T02:47:07+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T03:53:28+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T04:25:01+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T05:01:27+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T05:18:57+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T05:18:57+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T05:21:31+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T05:21:31+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T06:40:25+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T06:40:25+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T07:18:43+00:00 NOTICE Unable to detect valid feed configuration: No catalog ID
+2025-08-22T07:18:43+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T07:57:23+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T07:57:23+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T07:59:33+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T08:03:46+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T09:30:13+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T09:54:02+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T10:18:46+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T10:18:46+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T10:18:46+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T10:31:10+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T10:31:10+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T11:50:18+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T12:01:46+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T13:21:32+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T13:21:32+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T14:18:59+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T14:41:58+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T14:41:58+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T14:41:58+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T16:50:08+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T16:50:08+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T16:50:08+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T17:17:00+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T18:05:17+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T18:27:23+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T18:27:23+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T19:16:02+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T19:16:03+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T22:14:03+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T22:14:03+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T23:27:45+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2025-08-22T23:27:45+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2025-08-22T23:27:45+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []

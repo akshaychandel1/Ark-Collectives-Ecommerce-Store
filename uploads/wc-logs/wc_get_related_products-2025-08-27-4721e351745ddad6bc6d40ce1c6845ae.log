@@ -1,0 +1,2 @@
+2025-08-27T15:52:14+00:00 ERROR Invalid limit type passed to wc_get_related_products. Expected integer, got string with value: "4"
+2025-08-27T20:52:19+00:00 ERROR Invalid limit type passed to wc_get_related_products. Expected integer, got string with value: "4"

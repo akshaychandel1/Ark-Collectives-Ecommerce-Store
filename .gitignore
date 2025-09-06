@@ -1,0 +1,4 @@
+wp-config.php
+*.sql
+wp-content/cache/
+wp-content/backups/

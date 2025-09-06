@@ -1,0 +1,1020 @@
+2025-08-20T06:47:50+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => d09e2b0ea82b4889671b46c51d5a2af5
+            [Date] => Aug 20, 2025 @ 6:47
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.04778
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => NOcn6SOLfCguOxShcjHVEIUWc38ghMAuZU+ZnulOWFU=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => d09e2b0ea82b4889671b46c51d5a2af5
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 06:47:50 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 4
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 55fb3cee5f9596dcec54bf07cc7d33ce.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => 5EWscSwi_gIUseofMKCYLS37wLTTcYVDtHs0Ur5Qxu_MUizTREf6ow==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:09:45+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 6fb16a7dde41132827508522c4a3fcd9
+            [Date] => Aug 20, 2025 @ 7:09
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.10431
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => jSvMalpsu6AXJCaeiC2LKcvuPgA0PD9FhaCfCBQQ8NA=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => 6fb16a7dde41132827508522c4a3fcd9
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:09:44 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 3
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 bbb2364631ff900721998361bbef6f44.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => CpIeOpo0THctjnv_Dioot6eX76p80hjSICEYEI2oNNH-l3JyM6lV2Q==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:09:45+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => a5ba2a9b2ba4602da418b8f732967add
+            [Date] => Aug 20, 2025 @ 7:09
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.02843
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => J2qjO9jtgrBHLWYvqNoGX9EFduWXPQgtX5vxxm4l6rM=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => a5ba2a9b2ba4602da418b8f732967add
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:09:45 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 3
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 dbb6065d3602c806650346acc35d28f6.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => wFtGe7Rz1tWC4DO25j_uwxHLf8SLCe581mOLF1Gc98eVcDDHLQWJ7A==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:09:45+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => a5ba2a9b2ba4602da418b8f732967add
+            [Date] => Aug 20, 2025 @ 7:09
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.02746
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => W7tb0TmwNUWUhZCqDl1zRLUB98yINwCKvmaOGX7Z0J0=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => a5ba2a9b2ba4602da418b8f732967add
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:09:45 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 3
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 87fe3b04f666d88099d58b9e945b9d7a.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => ypOKtokN7sJYwJVkE0jOPMxAYNCXPBpcDnZGTa-eRQElQ0br0FA5Yg==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:13:49+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => becc9642e9741a1cf8e20f9490327c49
+            [Date] => Aug 20, 2025 @ 7:13
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.04749
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => 7I+tAC5klErKEhJx3Qy8bStFFNRn6DX3I3kNt6HBd+w=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => becc9642e9741a1cf8e20f9490327c49
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:13:49 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 4
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 01c3597499703ebcd149f670108cfd66.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => 8yon0IAnXhezAF6tw5WUEGYP98rWnEUx-b7Z21PmGiXWHQvOrajyKg==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:15:54+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => cf161c024cae776a3ba26019695b0098
+            [Date] => Aug 20, 2025 @ 7:15
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.06773
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => yHZ9JLo++gbVe3g2czO8s0IvXw7K1pAGjvG8Fbc+uLc=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => cf161c024cae776a3ba26019695b0098
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:15:54 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 4
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 42d8b5806519269a38fa2b69fb2e2d36.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => BwA2oL9ztM10raLl9HsMGG72mrWuoComRg9gteDnps_J-a8gSreeFA==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:15:54+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => cf161c024cae776a3ba26019695b0098
+            [Date] => Aug 20, 2025 @ 7:15
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.03259
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => WeP7l90rC0ndQxG8fGm+EcjySoMffYDb1BNjE+PRkyM=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => cf161c024cae776a3ba26019695b0098
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:15:54 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 3
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 ff57c5f46afb3c34bc85f104c3ede302.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => Cs_urhT1LI1TtbEABLLekTsy_B-gPNcp0SpHiK0xXEqCZzQKqZBI2w==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:16:57+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 7fecbc75d5bc0c0f005c4de45c3b7c27
+            [Date] => Aug 20, 2025 @ 7:16
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.06879
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => iGUOQIyK5SA+m6jW7KlJojp7WduWjT58F6eRv1+7x1s=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => 7fecbc75d5bc0c0f005c4de45c3b7c27
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:16:57 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 3
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 ec542c5e836fd455a11da607f04cc228.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => xpZ_wbho7VX5il1NZTTutLES_lm_y_PIwSU_zjzJXw7Q7SUMHnVMow==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:18:58+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => be893ec13455f919f71a3553cbdf2cda
+            [Date] => Aug 20, 2025 @ 7:18
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.07285
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => D+SUmN+xqk4iDVQlTzLKicHv7+Ws+p+uGh2EMjYtwIk=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => be893ec13455f919f71a3553cbdf2cda
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:18:58 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 2
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 ec542c5e836fd455a11da607f04cc228.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => qsDpf7UFmbNNfxU75lgy8RT3xwrgDkKJBfOBYjWZk04J1oBKfJBLpg==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:18:58+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => be893ec13455f919f71a3553cbdf2cda
+            [Date] => Aug 20, 2025 @ 7:18
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.03016
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => c+YRyx7GtUt3cKEOq1Pf7tq/PHHlyTWMdylQxILX+Uc=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => be893ec13455f919f71a3553cbdf2cda
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:18:58 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 4
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 242a03571e6f4bc95802d4a22f72d786.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => QXvlYfJRWft9GOIlUmGEbZM1z1bGSHzN_CT9Edws-29re_OKNsNq6g==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:19:38+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => e0af4a4e4a1f0734a88f683700bf8e30
+            [Date] => Aug 20, 2025 @ 7:19
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.04405
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => GiT0Zrx7ECYA+XiZ6svm9Wq1p9dEdeNSnF4jCIggmHE=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => e0af4a4e4a1f0734a88f683700bf8e30
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:19:38 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 5
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 244599dac3b6870d24f59489eedfd068.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => gGElpqstkajrN4OA7jfrtzChPKLVy_1qugGeTGdHFuSpSHXkf2z08w==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:28:51+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => e4971ac6b7abcfd1f48b3f3778e9028e
+            [Date] => Aug 20, 2025 @ 7:28
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.31481
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => VU6amGakKXzo+kc98Nd/ltFHxtFqZaGPtlGiY1jamx0=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => e4971ac6b7abcfd1f48b3f3778e9028e
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:28:51 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 4
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 ec542c5e836fd455a11da607f04cc228.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => ICivC4FJrR4VGRwNbYw3GzrmwKmiSlUE4hLwy69WR_haZXvAykPE-A==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:29:58+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 384b3e9a9ff5819ca317d171bc249681
+            [Date] => Aug 20, 2025 @ 7:29
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.07832
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => OohtiCGUdCiqxaQ3Cf4rc8n82TC27YEDuy0WqxSZTfA=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => 384b3e9a9ff5819ca317d171bc249681
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:29:58 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 3
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 d9ca63af6bc6b9db171b587df3922fa2.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => c2lP-H21d7Arax1JDkmxK0Vt-BUsmL-nx3RaHx9b6nzu_Hw21PjE6g==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T07:30:03+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 850da7af53eb0a94c0bf08eac4e5f8e1
+            [Date] => Aug 20, 2025 @ 7:30
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.04156
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.deleted
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => deleted
+                            [X-WC-Webhook-Signature] => UrftNewZUa48RKjeK4Da50qZsRzow59Bq1zzUg/qnRQ=
+                            [X-WC-Webhook-ID] => 6
+                            [X-WC-Webhook-Delivery-ID] => 850da7af53eb0a94c0bf08eac4e5f8e1
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 07:30:03 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 10
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 dbb6065d3602c806650346acc35d28f6.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => W6saUVoK8kN_HHXUuDDiAtZ_IuDXLqz9Tk9-LkIapR7NJZ2fzz1Jyg==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T10:34:39+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 7ecc766144d1a9a9eb4746caf67a0d6c
+            [Date] => Aug 20, 2025 @ 10:34
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.26752
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => 9NZx1wGqAZJccdahJ1jL4U3wvn8IQuXqzvcaw++gO8E=
+                            [X-WC-Webhook-ID] => 5
+                            [X-WC-Webhook-Delivery-ID] => 7ecc766144d1a9a9eb4746caf67a0d6c
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 10:34:39 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 2
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 ed7ae31235b8ed36f3f4794d64e4fb2a.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => ihnLEQI9DtAUXYTmnCegEgqwCaN_9pAoQGGLfJfIDIJvOrSCaLxWOw==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T10:41:38+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 8cee902ef0e3ddf8d06d65f7a006c8f7
+            [Date] => Aug 20, 2025 @ 10:41
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.14123
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => fToTAaYjhLduCrc0gQqMQIvomP/C6nIgWTq5oY6WurI=
+                            [X-WC-Webhook-ID] => 5
+                            [X-WC-Webhook-Delivery-ID] => 8cee902ef0e3ddf8d06d65f7a006c8f7
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 10:41:38 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 2
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 5fbc2d77f89ca4039c08d96ff12a95ee.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => BOM54-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => Lw0gm7Bc1S8LXoHba1QXenlUyVepQYBom0KVm8nq1eSPpjJA4rqDbA==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)
+2025-08-20T10:55:38+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 7d361de2453a280fd8b73dd3bce783b5
+            [Date] => Aug 20, 2025 @ 10:55
+            [URL] => https://sr-channel.shiprocket.in/v1/channel/woocommerce/product/7568051
+            [Duration] => 0.37937
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/9.9.5 Hookshot (WordPress/6.8.1)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ark-collectives.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => Dg5ILfZgeBiIbtn4bc3MFnPw0hAhD8Z3/rBCDCrqMGs=
+                            [X-WC-Webhook-ID] => 5
+                            [X-WC-Webhook-Delivery-ID] => 7d361de2453a280fd8b73dd3bce783b5
+                        )
+
+                )
+
+            [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-type] => application/json; charset=utf-8
+                                    [date] => Wed, 20 Aug 2025 10:55:38 GMT
+                                    [content-encoding] => gzip
+                                    [x-envoy-upstream-service-time] => 3
+                                    [server] => istio-envoy
+                                    [vary] => Accept-Encoding,Origin,Origin
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-headers] => Content-Type, Authorization No-Auth,X-Requested-With, Content-Type
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS
+                                    [access-control-allow-origin] => 
+                                    [x-cache] => Miss from cloudfront
+                                    [via] => 1.1 9a803fcb8affb1876f17edddcef9d21a.cloudfront.net (CloudFront)
+                                    [x-amz-cf-pop] => MAA51-P2
+                                    [alt-svc] => h3=":443"; ma=86400
+                                    [x-amz-cf-id] => 3YzDygEzWf3jMx_E9IcIMQWzJfu8flmvWLZjLVBkhIr4pKbq5z1ILw==
+                                )
+
+                        )
+
+                    [Body] => Webhook body is not logged unless WP_DEBUG mode is turned on. This is to avoid the storing of personal data in the logs.
+                )
+
+        )
+
+)

@@ -1,0 +1,142 @@
+/*
+    WC Styles shared accross all pages (pure WC pages + Elementor pages).
+*/
+body.woocommerce {
+	.woocommerce-error,
+	.woocommerce-info,
+	.woocommerce-message {
+		background-color: var(--vamtam-accent-color-5);
+		margin: 1em 0;
+		border: 1px solid;
+		padding: 20px 30px;
+		border-bottom-width: 3px;
+	}
+	.woocommerce-info {
+		border-color: #1e85be;
+	}
+	.woocommerce-info::before {
+		color: #1e85be;
+	}
+	.woocommerce-message {
+		border-color: #8fae1b;
+	}
+	.woocommerce-message::before {
+		color: #8fae1b;
+	}
+	.woocommerce-error {
+		border-color: #b81c23;
+	}
+	.woocommerce-error::before {
+		color: #b81c23;
+	}
+
+
+	.woocommerce-error .button,
+	.woocommerce-info .button,
+	.woocommerce-message .button,
+	&.woocommerce-page .woocommerce-error .button,
+	&.woocommerce-page .woocommerce-info .button,
+	&.woocommerce-page .woocommerce-message .button {
+		font-size: 80%;
+	}
+
+	.woocommerce-result-count {
+		margin: 0;
+		line-height: 2em;
+	}
+
+	.woocommerce-message {
+		&::before {
+			display: none;
+		}
+	}
+
+	&.single-product {
+		.woocommerce-info,
+		.woocommerce-error,
+		.woocommerce-message {
+			position: fixed;
+			top: auto;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			z-index: 99999;
+			margin-bottom: 0;
+			border-radius: 0;
+			background-color: var(--vamtam-accent-color-5);
+			color: var(--vamtam-accent-color-2-hc);
+			border: 0;
+
+			a:not(.button) {
+				color: var(--vamtam-accent-color-2-hc);
+			}
+		}
+
+		.woocommerce-message {
+			border-bottom: 0;
+
+			&, .vamtam-wc-msg {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
+
+			.vamtam-wc-msg {
+				margin-left: auto;
+				color: var(--vamtam-primary-font-color);
+			}
+
+			&.error {
+				color: var(--vamtam-accent-color-1);
+				border: 2px solid var(--vamtam-accent-color-1);
+			}
+
+			.button.wc-forward {
+				order: 1;
+				margin-left: 15px;
+				&:not(:hover){
+					color: currentColor;
+					background-color: transparent;
+				}
+				padding: var(--vamtam-button-solid-padding,22px 27px);
+			}
+
+			.vamtam-close-notice-btn {
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				order: 2;
+				margin-left: auto;
+				height: 1em;
+				&:not(:hover){
+					color: var(--vamtam-primary-font-color);
+					background-color: transparent;
+				}
+				padding: var(--vamtam-button-solid-padding,22px 27px);
+
+				&::before {
+					display: inline;
+					font-family: 'vamtam-theme';
+					content: icon('vamtam-theme-close-sample');
+					vertical-align: middle;
+				}
+
+				&:hover::before {
+					color: currentColor;
+				}
+			}
+		}
+	}
+}
+
+
+.woocommerce {
+	ul.products li.product .price ins {
+		font-weight: inherit;
+	}
+
+	.blockUI.blockOverlay {
+		background-color: var(--vamtam-accent-color-4) !important;
+		border-color: var(--vamtam-accent-color-4) !important;
+	}
+}

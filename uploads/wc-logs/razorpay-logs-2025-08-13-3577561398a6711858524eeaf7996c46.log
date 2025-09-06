@@ -1,0 +1,296 @@
+2025-08-13T00:12:27+00:00 INFO Running webhook cron.
+2025-08-13T00:12:27+00:00 INFO Webhook cron execution completed.
+2025-08-13T00:14:34+00:00 INFO Running webhook cron.
+2025-08-13T00:14:34+00:00 INFO Webhook cron execution completed.
+2025-08-13T00:50:42+00:00 INFO Running webhook cron.
+2025-08-13T00:50:42+00:00 INFO Webhook cron execution completed.
+2025-08-13T00:58:48+00:00 INFO Running webhook cron.
+2025-08-13T00:58:48+00:00 INFO Webhook cron execution completed.
+2025-08-13T01:38:15+00:00 INFO Running webhook cron.
+2025-08-13T01:38:15+00:00 INFO Webhook cron execution completed.
+2025-08-13T02:16:33+00:00 INFO Running webhook cron.
+2025-08-13T02:16:33+00:00 INFO Webhook cron execution completed.
+2025-08-13T02:19:43+00:00 INFO Running webhook cron.
+2025-08-13T02:19:43+00:00 INFO Webhook cron execution completed.
+2025-08-13T02:30:22+00:00 INFO Running webhook cron.
+2025-08-13T02:30:22+00:00 INFO Webhook cron execution completed.
+2025-08-13T02:39:49+00:00 INFO Running webhook cron.
+2025-08-13T02:39:49+00:00 INFO Webhook cron execution completed.
+2025-08-13T02:52:59+00:00 INFO Running webhook cron.
+2025-08-13T02:52:59+00:00 INFO Webhook cron execution completed.
+2025-08-13T02:58:06+00:00 INFO Running webhook cron.
+2025-08-13T02:58:06+00:00 INFO Webhook cron execution completed.
+2025-08-13T03:06:36+00:00 INFO Running webhook cron.
+2025-08-13T03:06:36+00:00 INFO Webhook cron execution completed.
+2025-08-13T03:23:22+00:00 INFO Running webhook cron.
+2025-08-13T03:23:22+00:00 INFO Webhook cron execution completed.
+2025-08-13T03:28:25+00:00 INFO Running webhook cron.
+2025-08-13T03:28:25+00:00 INFO Webhook cron execution completed.
+2025-08-13T03:50:36+00:00 INFO Running webhook cron.
+2025-08-13T03:50:36+00:00 INFO Webhook cron execution completed.
+2025-08-13T04:10:53+00:00 INFO Running webhook cron.
+2025-08-13T04:10:53+00:00 INFO Webhook cron execution completed.
+2025-08-13T04:32:24+00:00 INFO Running webhook cron.
+2025-08-13T04:32:24+00:00 INFO Webhook cron execution completed.
+2025-08-13T04:37:19+00:00 INFO Running webhook cron.
+2025-08-13T04:37:19+00:00 INFO Webhook cron execution completed.
+2025-08-13T04:40:31+00:00 INFO Running webhook cron.
+2025-08-13T04:40:31+00:00 INFO Webhook cron execution completed.
+2025-08-13T04:45:12+00:00 INFO Running webhook cron.
+2025-08-13T04:45:12+00:00 INFO Webhook cron execution completed.
+2025-08-13T04:58:41+00:00 INFO Running webhook cron.
+2025-08-13T04:58:41+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:00:42+00:00 INFO Running webhook cron.
+2025-08-13T05:00:42+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:17:18+00:00 INFO Running webhook cron.
+2025-08-13T05:17:18+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:25:58+00:00 INFO Running webhook cron.
+2025-08-13T05:25:58+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:32:40+00:00 INFO Running webhook cron.
+2025-08-13T05:32:40+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:36:35+00:00 INFO Running webhook cron.
+2025-08-13T05:36:35+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:39:12+00:00 INFO Running webhook cron.
+2025-08-13T05:39:12+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:44:20+00:00 INFO Running webhook cron.
+2025-08-13T05:44:20+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:49:18+00:00 INFO Running webhook cron.
+2025-08-13T05:49:18+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:50:58+00:00 INFO Trying to create one_cc_address_sync_cron
+2025-08-13T05:50:58+00:00 INFO Failed to create one_cc_address_sync_cron as invalid one cc merchant
+2025-08-13T05:50:58+00:00 INFO Attempting to delete one_cc_address_sync_cron, status: cancelled, message: invalid_1cc_merchant
+2025-08-13T05:50:58+00:00 INFO Deleted one_cc_address_sync_cron  if exists
+2025-08-13T05:50:58+00:00 INFO updateAddressSyncCronData: status=cancelled, message=invalid_1cc_merchant, cronStatus=deleted
+2025-08-13T05:50:58+00:00 INFO create one_cc_plugin_sync_cron successful
+2025-08-13T05:54:12+00:00 INFO Running webhook cron.
+2025-08-13T05:54:12+00:00 INFO Webhook cron execution completed.
+2025-08-13T05:59:15+00:00 INFO Running webhook cron.
+2025-08-13T05:59:15+00:00 INFO Webhook cron execution completed.
+2025-08-13T06:09:44+00:00 INFO Running webhook cron.
+2025-08-13T06:09:44+00:00 INFO Webhook cron execution completed.
+2025-08-13T06:27:42+00:00 INFO Running webhook cron.
+2025-08-13T06:27:42+00:00 INFO Webhook cron execution completed.
+2025-08-13T06:30:58+00:00 INFO Running webhook cron.
+2025-08-13T06:30:58+00:00 INFO Webhook cron execution completed.
+2025-08-13T06:36:40+00:00 INFO Running webhook cron.
+2025-08-13T06:36:40+00:00 INFO Webhook cron execution completed.
+2025-08-13T06:40:58+00:00 INFO Running webhook cron.
+2025-08-13T06:40:58+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:01:10+00:00 INFO Running webhook cron.
+2025-08-13T07:01:10+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:10:19+00:00 INFO Running webhook cron.
+2025-08-13T07:10:19+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:15:51+00:00 INFO Running webhook cron.
+2025-08-13T07:15:51+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:22:18+00:00 INFO Running webhook cron.
+2025-08-13T07:22:18+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:26:08+00:00 INFO Running webhook cron.
+2025-08-13T07:26:08+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:42:31+00:00 INFO Running webhook cron.
+2025-08-13T07:42:31+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:50:21+00:00 INFO Running webhook cron.
+2025-08-13T07:50:21+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:54:21+00:00 INFO Running webhook cron.
+2025-08-13T07:54:21+00:00 INFO Webhook cron execution completed.
+2025-08-13T07:59:53+00:00 INFO Running webhook cron.
+2025-08-13T07:59:53+00:00 INFO Webhook cron execution completed.
+2025-08-13T08:04:33+00:00 INFO Running webhook cron.
+2025-08-13T08:04:33+00:00 INFO Webhook cron execution completed.
+2025-08-13T08:13:08+00:00 INFO Running webhook cron.
+2025-08-13T08:13:08+00:00 INFO Webhook cron execution completed.
+2025-08-13T08:15:39+00:00 INFO Running webhook cron.
+2025-08-13T08:15:39+00:00 INFO Webhook cron execution completed.
+2025-08-13T08:19:15+00:00 INFO Running webhook cron.
+2025-08-13T08:19:15+00:00 INFO Webhook cron execution completed.
+2025-08-13T08:28:07+00:00 INFO Running webhook cron.
+2025-08-13T08:28:07+00:00 INFO Webhook cron execution completed.
+2025-08-13T08:33:11+00:00 INFO Running webhook cron.
+2025-08-13T08:33:11+00:00 INFO Webhook cron execution completed.
+2025-08-13T08:40:01+00:00 INFO Running webhook cron.
+2025-08-13T08:40:01+00:00 INFO Webhook cron execution completed.
+2025-08-13T08:56:40+00:00 INFO Running webhook cron.
+2025-08-13T08:56:40+00:00 INFO Webhook cron execution completed.
+2025-08-13T09:05:57+00:00 INFO Running webhook cron.
+2025-08-13T09:05:57+00:00 INFO Webhook cron execution completed.
+2025-08-13T09:20:17+00:00 INFO Running webhook cron.
+2025-08-13T09:20:17+00:00 INFO Webhook cron execution completed.
+2025-08-13T09:27:44+00:00 INFO Running webhook cron.
+2025-08-13T09:27:44+00:00 INFO Webhook cron execution completed.
+2025-08-13T09:39:00+00:00 INFO Running webhook cron.
+2025-08-13T09:39:00+00:00 INFO Webhook cron execution completed.
+2025-08-13T09:42:49+00:00 INFO Running webhook cron.
+2025-08-13T09:42:49+00:00 INFO Webhook cron execution completed.
+2025-08-13T09:45:06+00:00 INFO Running webhook cron.
+2025-08-13T09:45:06+00:00 INFO Webhook cron execution completed.
+2025-08-13T09:49:40+00:00 INFO Running webhook cron.
+2025-08-13T09:49:40+00:00 INFO Webhook cron execution completed.
+2025-08-13T10:07:02+00:00 INFO Running webhook cron.
+2025-08-13T10:07:02+00:00 INFO Webhook cron execution completed.
+2025-08-13T10:09:18+00:00 INFO Running webhook cron.
+2025-08-13T10:09:18+00:00 INFO Webhook cron execution completed.
+2025-08-13T10:17:07+00:00 INFO Running webhook cron.
+2025-08-13T10:17:07+00:00 INFO Webhook cron execution completed.
+2025-08-13T10:22:04+00:00 INFO Running webhook cron.
+2025-08-13T10:22:04+00:00 INFO Webhook cron execution completed.
+2025-08-13T10:41:51+00:00 INFO Running webhook cron.
+2025-08-13T10:41:51+00:00 INFO Webhook cron execution completed.
+2025-08-13T10:46:49+00:00 INFO Running webhook cron.
+2025-08-13T10:46:49+00:00 INFO Webhook cron execution completed.
+2025-08-13T10:49:19+00:00 INFO Running webhook cron.
+2025-08-13T10:49:19+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:03:20+00:00 INFO Running webhook cron.
+2025-08-13T11:03:20+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:12:32+00:00 INFO Running webhook cron.
+2025-08-13T11:12:32+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:24:18+00:00 INFO Running webhook cron.
+2025-08-13T11:24:18+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:31:45+00:00 INFO Running webhook cron.
+2025-08-13T11:31:45+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:35:25+00:00 INFO Running webhook cron.
+2025-08-13T11:35:25+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:39:34+00:00 INFO Running webhook cron.
+2025-08-13T11:39:34+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:45:05+00:00 INFO Running webhook cron.
+2025-08-13T11:45:05+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:53:44+00:00 INFO Running webhook cron.
+2025-08-13T11:53:44+00:00 INFO Webhook cron execution completed.
+2025-08-13T11:54:57+00:00 INFO Running webhook cron.
+2025-08-13T11:54:57+00:00 INFO Webhook cron execution completed.
+2025-08-13T12:01:56+00:00 INFO Running webhook cron.
+2025-08-13T12:01:56+00:00 INFO Webhook cron execution completed.
+2025-08-13T12:12:51+00:00 INFO Running webhook cron.
+2025-08-13T12:12:51+00:00 INFO Webhook cron execution completed.
+2025-08-13T12:16:26+00:00 INFO Running webhook cron.
+2025-08-13T12:16:26+00:00 INFO Webhook cron execution completed.
+2025-08-13T12:19:46+00:00 INFO Running webhook cron.
+2025-08-13T12:19:46+00:00 INFO Webhook cron execution completed.
+2025-08-13T12:26:00+00:00 INFO Running webhook cron.
+2025-08-13T12:26:00+00:00 INFO Webhook cron execution completed.
+2025-08-13T12:39:17+00:00 INFO Running webhook cron.
+2025-08-13T12:39:17+00:00 INFO Webhook cron execution completed.
+2025-08-13T12:47:05+00:00 INFO Running webhook cron.
+2025-08-13T12:47:05+00:00 INFO Webhook cron execution completed.
+2025-08-13T12:55:45+00:00 INFO Running webhook cron.
+2025-08-13T12:55:45+00:00 INFO Webhook cron execution completed.
+2025-08-13T13:13:10+00:00 INFO Running webhook cron.
+2025-08-13T13:13:10+00:00 INFO Webhook cron execution completed.
+2025-08-13T13:15:54+00:00 INFO Running webhook cron.
+2025-08-13T13:15:54+00:00 INFO Webhook cron execution completed.
+2025-08-13T13:23:04+00:00 INFO Running webhook cron.
+2025-08-13T13:23:04+00:00 INFO Webhook cron execution completed.
+2025-08-13T13:29:33+00:00 INFO Running webhook cron.
+2025-08-13T13:29:33+00:00 INFO Webhook cron execution completed.
+2025-08-13T13:40:29+00:00 INFO Running webhook cron.
+2025-08-13T13:40:29+00:00 INFO Webhook cron execution completed.
+2025-08-13T13:49:40+00:00 INFO Running webhook cron.
+2025-08-13T13:49:40+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:01:07+00:00 INFO Running webhook cron.
+2025-08-13T14:01:07+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:07:33+00:00 INFO Running webhook cron.
+2025-08-13T14:07:33+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:18:22+00:00 INFO Running webhook cron.
+2025-08-13T14:18:22+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:19:18+00:00 INFO Running webhook cron.
+2025-08-13T14:19:18+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:24:27+00:00 INFO Running webhook cron.
+2025-08-13T14:24:27+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:29:32+00:00 INFO Running webhook cron.
+2025-08-13T14:29:32+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:34:36+00:00 INFO Running webhook cron.
+2025-08-13T14:34:36+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:39:28+00:00 INFO Running webhook cron.
+2025-08-13T14:39:28+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:44:24+00:00 INFO Running webhook cron.
+2025-08-13T14:44:24+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:49:13+00:00 INFO Running webhook cron.
+2025-08-13T14:49:13+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:54:12+00:00 INFO Running webhook cron.
+2025-08-13T14:54:12+00:00 INFO Webhook cron execution completed.
+2025-08-13T14:59:12+00:00 INFO Running webhook cron.
+2025-08-13T14:59:12+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:06:54+00:00 INFO Running webhook cron.
+2025-08-13T15:06:54+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:12:44+00:00 INFO Running webhook cron.
+2025-08-13T15:12:44+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:15:06+00:00 INFO Running webhook cron.
+2025-08-13T15:15:06+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:19:37+00:00 INFO Running webhook cron.
+2025-08-13T15:19:37+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:24:58+00:00 INFO Running webhook cron.
+2025-08-13T15:24:58+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:29:40+00:00 INFO Running webhook cron.
+2025-08-13T15:29:40+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:34:14+00:00 INFO Running webhook cron.
+2025-08-13T15:34:14+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:39:12+00:00 INFO Running webhook cron.
+2025-08-13T15:39:12+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:44:36+00:00 INFO Running webhook cron.
+2025-08-13T15:44:36+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:49:36+00:00 INFO Running webhook cron.
+2025-08-13T15:49:36+00:00 INFO Webhook cron execution completed.
+2025-08-13T15:54:57+00:00 INFO Running webhook cron.
+2025-08-13T15:54:57+00:00 INFO Webhook cron execution completed.
+2025-08-13T16:22:38+00:00 INFO Running webhook cron.
+2025-08-13T16:22:38+00:00 INFO Webhook cron execution completed.
+2025-08-13T16:24:21+00:00 INFO Running webhook cron.
+2025-08-13T16:24:21+00:00 INFO Webhook cron execution completed.
+2025-08-13T16:41:58+00:00 INFO Running webhook cron.
+2025-08-13T16:41:58+00:00 INFO Webhook cron execution completed.
+2025-08-13T16:45:55+00:00 INFO Running webhook cron.
+2025-08-13T16:45:55+00:00 INFO Webhook cron execution completed.
+2025-08-13T17:09:32+00:00 INFO Running webhook cron.
+2025-08-13T17:09:32+00:00 INFO Webhook cron execution completed.
+2025-08-13T17:14:13+00:00 INFO Running webhook cron.
+2025-08-13T17:14:13+00:00 INFO Webhook cron execution completed.
+2025-08-13T17:35:07+00:00 INFO Running webhook cron.
+2025-08-13T17:35:07+00:00 INFO Webhook cron execution completed.
+2025-08-13T17:50:16+00:00 INFO Running webhook cron.
+2025-08-13T17:50:16+00:00 INFO Webhook cron execution completed.
+2025-08-13T18:06:09+00:00 INFO Running webhook cron.
+2025-08-13T18:06:09+00:00 INFO Webhook cron execution completed.
+2025-08-13T18:16:25+00:00 INFO Running webhook cron.
+2025-08-13T18:16:25+00:00 INFO Webhook cron execution completed.
+2025-08-13T18:41:55+00:00 INFO Running webhook cron.
+2025-08-13T18:41:55+00:00 INFO Webhook cron execution completed.
+2025-08-13T18:55:41+00:00 INFO Running webhook cron.
+2025-08-13T18:55:41+00:00 INFO Webhook cron execution completed.
+2025-08-13T18:59:20+00:00 INFO Running webhook cron.
+2025-08-13T18:59:20+00:00 INFO Webhook cron execution completed.
+2025-08-13T19:06:53+00:00 INFO Running webhook cron.
+2025-08-13T19:06:53+00:00 INFO Webhook cron execution completed.
+2025-08-13T19:12:59+00:00 INFO Running webhook cron.
+2025-08-13T19:12:59+00:00 INFO Webhook cron execution completed.
+2025-08-13T19:20:23+00:00 INFO Running webhook cron.
+2025-08-13T19:20:23+00:00 INFO Webhook cron execution completed.
+2025-08-13T19:25:30+00:00 INFO Running webhook cron.
+2025-08-13T19:25:30+00:00 INFO Webhook cron execution completed.
+2025-08-13T19:40:51+00:00 INFO Running webhook cron.
+2025-08-13T19:40:51+00:00 INFO Webhook cron execution completed.
+2025-08-13T20:03:49+00:00 INFO Running webhook cron.
+2025-08-13T20:03:49+00:00 INFO Webhook cron execution completed.
+2025-08-13T20:04:30+00:00 INFO Running webhook cron.
+2025-08-13T20:04:30+00:00 INFO Webhook cron execution completed.
+2025-08-13T20:28:48+00:00 INFO Running webhook cron.
+2025-08-13T20:28:48+00:00 INFO Webhook cron execution completed.
+2025-08-13T20:34:04+00:00 INFO Running webhook cron.
+2025-08-13T20:34:04+00:00 INFO Webhook cron execution completed.
+2025-08-13T20:41:39+00:00 INFO Running webhook cron.
+2025-08-13T20:41:39+00:00 INFO Webhook cron execution completed.
+2025-08-13T21:16:26+00:00 INFO Running webhook cron.
+2025-08-13T21:16:26+00:00 INFO Webhook cron execution completed.
+2025-08-13T21:30:14+00:00 INFO Running webhook cron.
+2025-08-13T21:30:14+00:00 INFO Webhook cron execution completed.
+2025-08-13T21:44:52+00:00 INFO Running webhook cron.
+2025-08-13T21:44:52+00:00 INFO Webhook cron execution completed.
+2025-08-13T21:54:08+00:00 INFO Running webhook cron.
+2025-08-13T21:54:08+00:00 INFO Webhook cron execution completed.
+2025-08-13T22:09:26+00:00 INFO Running webhook cron.
+2025-08-13T22:09:26+00:00 INFO Webhook cron execution completed.
+2025-08-13T23:05:24+00:00 INFO Running webhook cron.
+2025-08-13T23:05:24+00:00 INFO Webhook cron execution completed.
+2025-08-13T23:30:42+00:00 INFO Running webhook cron.
+2025-08-13T23:30:42+00:00 INFO Webhook cron execution completed.
+2025-08-13T23:51:04+00:00 INFO Running webhook cron.
+2025-08-13T23:51:04+00:00 INFO Webhook cron execution completed.
+2025-08-13T23:58:28+00:00 INFO Running webhook cron.
+2025-08-13T23:58:28+00:00 INFO Webhook cron execution completed.

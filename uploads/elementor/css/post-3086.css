@@ -1,0 +1,9 @@
+.elementor-3086 .elementor-element.elementor-element-19d4234d{margin-top:0px;margin-bottom:0px;}.elementor-3086 .elementor-element.elementor-element-2f1aaee5{font-family:"Mattone", Kanit;font-size:14px;}body.elementor-page-3086:not(.elementor-motion-effects-element-type-background), body.elementor-page-3086 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-vamtam_accent_2 );}:root{--page-title-display:none;}@media(max-width:1024px){.elementor-3086 .elementor-element.elementor-element-19d4234d{margin-top:60px;margin-bottom:60px;}}@media(max-width:767px){.elementor-3086 .elementor-element.elementor-element-19d4234d{margin-top:40px;margin-bottom:120px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Mattone';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://ark-collectives.com/wp-content/uploads/2021/07/Mattone-150.woff2') format('woff2'),
+		url('https://ark-collectives.com/wp-content/uploads/2021/07/Mattone-150.woff') format('woff');
+}
+/* End Custom Fonts CSS */
