@@ -1,32 +1,28 @@
-# Ark-Collectives-Ecommerce-Store
-
 # Ark Collectives Ecommerce Store 🛒
 
-A full-stack ecommerce application built with Node.js, Express, MongoDB, and React.  
+An ecommerce web application built with **PHP** and **JavaScript**.  
 This project allows users to browse products, add items to a cart, and place orders.
 
 ---
 
 ## 🚀 Features
-- User authentication (JWT)
-- Product listing with categories
-- Shopping cart & checkout flow
-- Admin dashboard for managing products
-- RESTful API with Express & MongoDB
+- Product catalog with categories
+- Shopping cart & checkout
+- User authentication (login/register)
+- Order management
+- Admin panel for managing products
 
 ---
 
 ## 🛠 Tech Stack
-- **Backend:** Node.js, Express, MongoDB, Mongoose
-- **Frontend:** React, Redux (if used), Tailwind CSS (or your styling choice)
-- **Authentication:** JWT, bcrypt
-- **Other Tools:** dotenv, nodemon, Postman for API testing
+- **Backend:** PHP (Vanilla PHP or with framework if you used one)
+- **Frontend:** HTML, CSS, JavaScript
+- **Database:** MySQL/MariaDB
 
 ---
 
 ## 📦 Installation & Setup
 
-1. Clone the repo:
+1. Clone the repository:
    ```bash
    git clone https://github.com/your-username/Ark-Collectives-Ecommerce-Store.git
-   cd Ark-Collectives-Ecommerce-Store
